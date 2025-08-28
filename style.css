@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #DF22B2;
+  border: 10px solid yellow;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+/* Container section */
+.container {
+  display: flex;           /* FIXED → previously "width:" was incomplete */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Game board */
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+  margin-top: 1rem;
+}
+
+/* Each box (TicTacToe cell) */
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 1);
+  font-size: 8vmin;
+  font-weight: bold;
+  background-color: white;
+  cursor: pointer;
+  color: #222;
+}
+
+/* Reset and New Game buttons */
+#reset-btn, 
+#new-btn {
+  padding: 1rem;
+  font-size: 1.25rem;
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+#reset-btn:hover, 
+#new-btn:hover {
+  background-color: #333;
+}
+
+/* Message style */
+#msg {
+  color: black;
+  font-size: 6vmin;
+  font-weight: bold;
+}
+
+.msg-container {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hide {
+  display: none;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: yellow;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px black;
+}
